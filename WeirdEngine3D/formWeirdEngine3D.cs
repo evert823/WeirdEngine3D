@@ -109,8 +109,8 @@ namespace WeirdEngine3D
             MyWeirdEngineMoveFinder = new WeirdEngineMoveFinder();
             MyWeirdEngineJson = new WeirdEngineJson(this.MyWeirdEngineMoveFinder);
             MyWeirdEngineMoveFinder.MyWeirdEngineJson = this.MyWeirdEngineJson;//Just a reference
-            MyWeirdEngineJson.jsonsourcepath = "C:\\Users\\Evert Jan\\pythonprojects\\chesspython3d\\";
-            MyWeirdEngineJson.jsonworkpath = "C:\\Users\\Evert Jan\\pythonprojects\\chesspython3d\\";
+            MyWeirdEngineJson.jsonsourcepath = "C:\\Users\\ejkar\\pythonprojects\\chesspython3d\\";
+            MyWeirdEngineJson.jsonworkpath = "C:\\Users\\ejkar\\pythonprojects\\chesspython3d\\";
             string infilename = "game3d";
             MyWeirdEngineJson.LoadPieceTypesFromJson(infilename);
             MyWeirdEngineJson.SavePieceTypesAsJson(infilename);
